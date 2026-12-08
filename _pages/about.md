@@ -23,7 +23,7 @@ latest_posts:
 
 I completed my Ph.D. in December 2026 at [Télécom Paris](https://www.telecom-paris.fr/) (LTCI, Institut Polytechnique de Paris) and [ONERA](https://www.onera.fr/) (DOTA/AILab), advised by Yann Gousseau and Sidonie Lefebvre. My research focused on **generative models for imaging**, with clouds as the main application.
 
-Before that, I graduated from [CentraleSupélec](https://www.centralesupelec.fr/) with a major in mathematics and data science, and did research internships at ONERA and Stellantis.
+Before that, I graduated from [CentraleSupélec](https://www.centralesupelec.fr/) with a major in mathematics and data science, and did research internships at ONERA and Stellantis. You can find more information in my [résumé]({{ '/cv/' | relative_url }}).
 
 **Research interests**
 
