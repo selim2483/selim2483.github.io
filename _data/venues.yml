@@ -1,16 +1,17 @@
+# Badge colors: journal = dark blue, conferences = site blue, thesis = grey
 "TGRS":
   url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=36
-  color: "#00629b"
+  color: "#00468c"
 
 "WHISPERS":
-  color: "#2e7d32"
+  color: "#0076df"
 
 "GRETSI":
   url: https://gretsi.fr/
-  color: "#8e24aa"
+  color: "#0076df"
 
 "RAQRS":
-  color: "#ef6c00"
+  color: "#0076df"
 
 "PhD":
   color: "#5a5a5a"
