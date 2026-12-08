@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Ph.D. in generative models for imaging · <a href='https://www.telecom-paris.fr/'>Télécom Paris</a> & <a href='https://www.onera.fr/'>ONERA</a>
 

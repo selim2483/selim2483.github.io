@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Teaching assistant at Télécom Paris (2023–2026), lab sessions, tutorials and oral examinations.
 nav: true
 nav_order: 2
