@@ -207,3 +207,10 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+// Local override: always white text in the colored venue badges of publications (light and dark mode)
+.publications ol.bibliography li .abbr abbr,
+.publications ol.bibliography li .abbr abbr a,
+.publications ol.bibliography li .abbr abbr div {
+  color: #fff !important;
+}
