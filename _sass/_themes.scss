@@ -214,3 +214,32 @@ html[data-theme-setting="light"] {
 .publications ol.bibliography li .abbr abbr div {
   color: #fff !important;
 }
+
+// Local override: small blue social icons under the profile photo
+.profile .profile-social {
+  margin-top: 0.75rem;
+  .contact-icons {
+    font-size: 1.6rem;
+    line-height: 1;
+    a {
+      margin: 0 0.25rem;
+      i::before {
+        color: var(--global-theme-color) !important;
+      }
+      &:hover i::before {
+        color: var(--global-hover-color) !important;
+        opacity: 0.8;
+      }
+      img {
+        width: 1.4rem;
+        height: 1.4rem;
+        margin-bottom: 0;
+      }
+      svg {
+        width: 1.5rem;
+        height: 1.6rem;
+        margin-bottom: 0;
+      }
+    }
+  }
+}
