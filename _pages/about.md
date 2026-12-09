@@ -31,3 +31,5 @@ Before that, I graduated from [CentraleSupélec](https://www.centralesupelec.fr/
 - **Remote sensing:** multispectral and hyperspectral imaging.
 
 I am currently looking for postdoctoral positions starting in 2027. Feel free to reach out!
+
+**Contact:** selimollivier24 [at] gmail [dot] com
